@@ -240,7 +240,7 @@
     "recast": "^0.23.5",
     "semver": "^7.7.3",
     "use-sync-external-store": "^1.5.0",
-    "ws": "^8.18.0"
+    "ws": "^8.20.1"
   },
   "devDependencies": {
     "@aw-web-design/x-default-browser": "1.4.126",
@@ -338,7 +338,7 @@
     "p-limit": "^7.2.0",
     "package-manager-detector": "^1.1.0",
     "picocolors": "^1.1.0",
-    "picomatch": "^2.3.0",
+    "picomatch": "^2.3.2",
     "picoquery": "^1.4.0",
     "polished": "^4.2.2",
     "polka": "^1.0.0-next.28",
