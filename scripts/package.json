@@ -149,7 +149,7 @@
     "ts-dedent": "^2.2.0",
     "type-fest": "~2.19",
     "typescript": "^5.9.3",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.1",
     "vitest": "^4.1.0",
     "wait-on": "^8.0.3",
     "window-size": "^1.1.1",
